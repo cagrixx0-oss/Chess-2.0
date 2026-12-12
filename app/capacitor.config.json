@@ -1,7 +1,0 @@
-{
-  "appId": "com.satranc.app",
-  "appName": "Satranç",
-  "webDir": "www",
-  "server": { "androidScheme": "https" },
-  "backgroundColor": "#f6f3ec"
-}
